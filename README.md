@@ -42,5 +42,5 @@ Since the project uses CDN links for MediaPipe dependencies and plain HTML/JS, *
 ### Method 1: Local Server (Recommended)
 1. Clone or download the repository:
    ```bash
-   git clone [https://github.com/your-username/gesture-garden.git](https://github.com/your-username/gesture-garden.git)
+   git clone (https://abirknows.github.io/Organic-Living-Garden/)
    cd gesture-garden
