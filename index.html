@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Realistic 2D Gesture Garden</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- MediaPipe Hand Tracking CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div id="container">
+    <div class="title-overlay">
+      <h1>🌱 Organic Living Garden</h1>
+    </div>
+    <video id="webcam" autoplay playsinline></video>
+    <canvas id="canvas"></canvas>
+
+    <div class="debug-panel">
+      <strong style="color: #79d7a2;">Garden Controls</strong>
+      
+      <label>Flower Type:</label>
+      <select id="flower-type">
+        <option value="tulip">Rose Tulip 🌷</option>
+        <option value="sunflower">Sunflower 🌻</option>
+        <option value="lotus">Wild Daisy 🌼</option>
+      </select>
+
+      <label>Grow Threshold: <span id="thresh-val">0.18</span></label>
+      <input type="range" id="threshold" min="0.05" max="0.4" step="0.01" value="0.18">
+      
+      <label>Cooldown (ms): <span id="cool-val">800</span></label>
+      <input type="range" id="cooldown" min="300" max="3000" step="100" value="800">
+
+      <label>Smoothing (Alpha): <span id="smooth-val">0.2</span></label>
+      <input type="range" id="smoothing" min="0.05" max="0.8" step="0.05" value="0.2">
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
